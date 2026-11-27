@@ -1,0 +1,6 @@
+{
+  "name": "Kalikkalam — Childhood Hide & Seek",
+  "description": "Nostalgic Kerala childhood hide-and-seek across Thangamudi, Venice of the East, and Trivandrum with dynamic monsoon weather and multiplayer compounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
